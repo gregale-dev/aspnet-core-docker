@@ -1,0 +1,5 @@
+.git
+.gregale
+.env*
+bin
+obj

@@ -1,0 +1,4 @@
+.gregale/
+.env*
+bin/
+obj/
